@@ -1,6 +1,8 @@
 # Proyectos
 
-* Proyecto I: **Diseño e implementación de un osciloscopio digital.   **
+* Proyecto I: **Diseño e implementación de un osciloscopio digital.  **
+
+
 
 1. Justificación
 
@@ -19,6 +21,8 @@
 8. Análisis de costos
 
 9. Referencias
+
+
 
 * Proyecto II: Por definir
 
