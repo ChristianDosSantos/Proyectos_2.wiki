@@ -16,7 +16,7 @@ El objetivo de esta etapa consiste en preparar la señal a medir para ser detect
 
   Para el acondicionamiento de las señales analógicas, el buffer se puede lograr simplemente mediante un amplificador operacional en configuración seguidor de voltaje, el cual ofrece una impedancia de entrada alta y de salida muy pequeña. Dicha configuración se presenta a continuación.
 
-![](file:///tmp/lu14617onezia.tmp/lu14617onezjp_tmp_9a8dcb855df4332a.png)
+![](/assets/import2.png)
 
 Como amplificador operacional se emplea el modelo LM324, el cual posee integrado cuatro dispositivos de este tipo. Debido a que desean dos canales, solo dos amplificadores serán empleados, quedando dos disponibles para futuros proyectos. Según la ficha técnica de este integrado, el mismo es capaz de operar hasta 32V unipolar, con ancho de banda unitario de 1 MHz, y corriente de salida de 20mA típico. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
 
