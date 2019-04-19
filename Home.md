@@ -2,29 +2,25 @@
 
 * Proyecto I: **Diseño e implementación de un osciloscopio digital.** ** **
 
-
-
 1. [Objetivos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_objetivo)
 
 2. [Justificación](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_justificacion)
 
-3. Requerimientos técnicos.
+3. [Requerimientos técnicos.](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_requerimientos)
 
-4. Diagrama de bloques del circuito
+4. [Diagrama de bloques del ](https://github.com/ChristianDosSantos/Proyectos_2/wiki/diagrama)[[circuito](https://github.com/ChristianDosSantos/Proyectos_2/wiki/diagrama)](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_diagrama)
 
-5. Análisis de operación del equipo
+5. [Análisis de operación del equipo](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_operacion)
 
-6. Procedimiento experimental
+6. [Procedimiento experimental](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_procedimiento_experimental)
 
-7. Resultados experimentales
+7. [Resultados experimentales](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_resultados)
 
-8. Conclusiones
+8. [Conclusiones](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_conclusiones)
 
-9. Análisis de costos
+9. [Análisis de costos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_costos)
 
-10. Referencias
-
-
+10. [Referencias](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_referencias)
 
 * Proyecto II: Por definir
 
