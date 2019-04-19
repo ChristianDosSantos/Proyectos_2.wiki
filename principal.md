@@ -2,9 +2,7 @@
 
 * Proyecto I: **Diseño e implementación de un osciloscopio digital.  **
 
-
-
-1. Justificación
+1. [Justificación](/p1_justificacion.md)
 
 2. Requerimientos técnicos.
 
@@ -21,8 +19,6 @@
 8. Análisis de costos
 
 9. Referencias
-
-
 
 * Proyecto II: Por definir
 
