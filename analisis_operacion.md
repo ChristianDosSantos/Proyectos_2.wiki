@@ -1,10 +1,10 @@
 ## Análisis de operación del equipo
 
- El diseño planteado consta de tres grandes etapas: acondicionamiento analógico de la señal; adquisición, pre-procesamiento y transmisión; y recepción e interfaz con el usuario. A continuación se explicará la implementación de cada una de ellas, detallando aspectos relevantes del hardware y/o software empleado.
+El diseño planteado consta de tres grandes etapas: acondicionamiento analógico de la señal; adquisición, pre-procesamiento y transmisión; y recepción e interfaz con el usuario. A continuación se explicará la implementación de cada una de ellas, detallando aspectos relevantes del hardware y/o software empleado.
 
 #### **Acondicionamiento analógico de la señal.**
 
- El objetivo de esta etapa consiste en preparar la señal a medir para ser detectada por un conversor analógico-digital. Las características de la misma son las siguientes:
+El objetivo de esta etapa consiste en preparar la señal a medir para ser detectada por un conversor analógico-digital. Las características de la misma son las siguientes:
 
 * Rango de 0 a 5V.
 
@@ -18,15 +18,13 @@
 
 ![](file:///tmp/lu14617onezia.tmp/lu14617onezjp_tmp_9a8dcb855df4332a.png)
 
-  Como amplificador operacional se emplea el modelo LM324, el cual posee integrado cuatro dispositivos de este tipo. Debido a que desean dos canales, solo dos amplificadores serán empleados, quedando dos disponibles para futuros proyectos. Según la ficha técnica de este integrado, el mismo es capaz de operar hasta 32V unipolar, con ancho de banda unitario de 1 MHz, y corriente de salida de 20mA típico. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
+Como amplificador operacional se emplea el modelo LM324, el cual posee integrado cuatro dispositivos de este tipo. Debido a que desean dos canales, solo dos amplificadores serán empleados, quedando dos disponibles para futuros proyectos. Según la ficha técnica de este integrado, el mismo es capaz de operar hasta 32V unipolar, con ancho de banda unitario de 1 MHz, y corriente de salida de 20mA típico. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
 
+![](/assets/import.png)
 
+Para el caso digital, el buffer a emplear es un circuito negador. El mismo se encuentra implementado en el integrado HD74LS04P. De acuerdo a la ficha técnica, éste cuenta con seis con negadores lógicos de 5V, con corriente máxima de salida de 6.6mA, y retardo por propagación de 15ns. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
 
-   Para el caso digital, el buffer a emplear es un circuito negador. El mismo se encuentra implementado en el integrado HD74LS04P. De acuerdo a la ficha técnica, éste cuenta con seis con negadores lógicos de 5V, con corriente máxima de salida de 6.6mA, y retardo por propagación de 15ns. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
-
-
-
-  Para la subetapa de protección se plantea emplear un simple limitador de voltaje con diodo zener. En este caso se emplea el modelo BZX55C, el cual tiene un voltaje de conducción de 3V y una corriente máxima de 5mA. A pesar de limitar a un valor menor a los 5V, este circuito permite evitar que ciertos imprevistos generen daños irreversibles en los ADC integrados al microcontrolador. El circuito emplear se presenta a continuación
+Para la subetapa de protección se plantea emplear un simple limitador de voltaje con diodo zener. En este caso se emplea el modelo BZX55C, el cual tiene un voltaje de conducción de 3V y una corriente máxima de 5mA. A pesar de limitar a un valor menor a los 5V, este circuito permite evitar que ciertos imprevistos generen daños irreversibles en los ADC integrados al microcontrolador. El circuito emplear se presenta a continuación
 
 ![](file:///tmp/lu14617onezia.tmp/lu14617onezjp_tmp_8e62ed099fc71a9c.png)
 
