@@ -1,6 +1,6 @@
 # Proyectos
 
-* Proyecto I: **Diseño e implementación de un osciloscopio digital.  **
+* Proyecto I: **Diseño e implementación de un osciloscopio digital.** ** **
 
 * [Justificación](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_justificacion)
 
