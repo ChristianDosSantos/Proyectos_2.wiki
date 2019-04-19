@@ -2,25 +2,25 @@
 
 * Proyecto I: **Diseño e implementación de un osciloscopio digital.** ** **
 
-1. [Objetivos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_objetivo)
+* [Objetivos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_objetivo)
 
-2. [Justificación](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_justificacion)
+* [Justificación](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_justificacion)
 
-3. [Requerimientos técnicos.](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_requerimientos)
+* [Requerimientos técnicos.](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_requerimientos)
 
-4. [Diagrama de bloques del ](https://github.com/ChristianDosSantos/Proyectos_2/wiki/diagrama)[[circuito](https://github.com/ChristianDosSantos/Proyectos_2/wiki/diagrama)](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_diagrama)
+* [Diagrama de bloques del circuito](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_operacion)
 
-5. [Análisis de operación del equipo](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_operacion)
+* [Análisis de operación del equipo](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_operacion)
 
-6. [Procedimiento experimental](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_procedimiento_experimental)
+* [Procedimiento experimental](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_procedimiento_experimental)
 
-7. [Resultados experimentales](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_resultados)
+* [Resultados experimentales](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_resultados)
 
-8. [Conclusiones](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_conclusiones)
+* [Conclusiones](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_conclusiones)
 
-9. [Análisis de costos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_costos)
+* [Análisis de costos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_costos)
 
-10. [Referencias](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_referencias)
+* [Referencias](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_referencias)
 
 * Proyecto II: Por definir
 
