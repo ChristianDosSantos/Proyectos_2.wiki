@@ -38,7 +38,7 @@ Para la subetapa de protección se plantea emplear un simple limitador de voltaj
 
 Finalmente, el circuito final a emplear es el siguiente:
 
-                                                       ![](https://lh5.googleusercontent.com/ZSMbeBxwTAA7ihpZdDDXiHrvSD8FFXmdcibJI-Re_bNKgc1JeAbvFe19y7cFiweQf7ChyhYJlYUwZT9x2gb_vzCzuWi87R4uhw9T166YPZTNx3mBabDDnaObQsZ4alXBNTpLv4yI)
+                                     ![](https://lh5.googleusercontent.com/ZSMbeBxwTAA7ihpZdDDXiHrvSD8FFXmdcibJI-Re_bNKgc1JeAbvFe19y7cFiweQf7ChyhYJlYUwZT9x2gb_vzCzuWi87R4uhw9T166YPZTNx3mBabDDnaObQsZ4alXBNTpLv4yI)
 
 #### Pre-procesamiento y transmisión.
 
