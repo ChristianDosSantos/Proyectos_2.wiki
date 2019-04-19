@@ -4,7 +4,7 @@ Los sistemas electrónicos modernos necesitan realizar diversas tareas complejas
 
 El sistema de acondicionamiento y adquisición desarrollado servirá de base para diversidad de proyectos que involucren detección de estímulos ambientales de cualquier índole \(obtenidos mediante el sensor indicado\). De este modo, el desarrollo final podrá ser empleado en otras aplicaciones de gran relevancia industrial y comercial.
 
-#### 
+[IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
 
 
