@@ -42,5 +42,5 @@ Finalmente, el circuito final a emplear es el siguiente:
 
 #### Recepción e interfaz con el usuario.
 
-
+[IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
