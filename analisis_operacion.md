@@ -1,6 +1,6 @@
 ```
     @page { size: 8.5in 11in; margin: 0.79in }  
-    p { margin-bottom: 0.1in; line-height: 115%; background: transparent }  
+    p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
 ```
 
 **Análisis de operación del equipo**
