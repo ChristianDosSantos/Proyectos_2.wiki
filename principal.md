@@ -2,23 +2,23 @@
 
 * Proyecto I: **Diseño e implementación de un osciloscopio digital.  **
 
-1. [Justificación](/p1_justificacion.md)
+* [Justificación](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_justificacion)
 
-2. Requerimientos técnicos.
+* Requerimientos técnicos.
 
-3. Diagrama de bloques del circuito
+* Diagrama de bloques del circuito
 
-4. Análisis de operación del equipo
+* Análisis de operación del equipo
 
-5. Procedimiento experimental
+* Procedimiento experimental
 
-6. Resultados experimentales
+* Resultados experimentales
 
-7. Conclusiones
+* Conclusiones
 
-8. Análisis de costos
+* Análisis de costos
 
-9. Referencias
+* Referencias
 
 * Proyecto II: Por definir
 
