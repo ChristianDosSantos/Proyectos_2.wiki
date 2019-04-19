@@ -1,9 +1,9 @@
-**Objetivos**
+## Objetivos
 
 **General:**
 
-* Diseñar e implementar un osciloscopio digital con canales analógicos y digitales.**  
-  **
+* Diseñar e implementar un osciloscopio digital con canales analógicos y digitales.\*\*  
+  \*\*
 
 **Específicos:**
 
@@ -12,8 +12,6 @@
 * Desarrollar un software embebido capaz de emplear los recursos de un microcontrolador para adquirir, muestrear, procesar y enviar a una computadora la información relevante de la señal medida.
 
 * Desarrollar una aplicación de escritorio de alto nivel capaz de recibir la información recibida del sistema embebido, procesarla y mostrarla en pantalla según los requerimientos del usuario.
-
-
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
