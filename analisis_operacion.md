@@ -16,11 +16,11 @@ El objetivo de esta etapa consiste en preparar la señal a medir para ser detect
 
   Para el acondicionamiento de las señales analógicas, el buffer se puede lograr simplemente mediante un amplificador operacional en configuración seguidor de voltaje, el cual ofrece una impedancia de entrada alta y de salida muy pequeña. Dicha configuración se presenta a continuación.
 
-![](/assets/import2.png)
+![](https://lh4.googleusercontent.com/WyqYDEgI9RzbqHE6lbRQDOoe0VqAx7ieg8ZqT2uhhlh-q9453mfA5hDnQ5D-5NPVMNukUWbhYrcUm4R7alEhbdWuIi8rErneHdFJkQj6mha0-XVgO4GhhBPoaHOMEbmb5_1ZMNle)
 
 Como amplificador operacional se emplea el modelo LM324, el cual posee integrado cuatro dispositivos de este tipo. Debido a que desean dos canales, solo dos amplificadores serán empleados, quedando dos disponibles para futuros proyectos. Según la ficha técnica de este integrado, el mismo es capaz de operar hasta 32V unipolar, con ancho de banda unitario de 1 MHz, y corriente de salida de 20mA típico. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
 
-![](/assets/import.png)
+
 
 Para el caso digital, el buffer a emplear es un circuito negador. El mismo se encuentra implementado en el integrado HD74LS04P. De acuerdo a la ficha técnica, éste cuenta con seis con negadores lógicos de 5V, con corriente máxima de salida de 6.6mA, y retardo por propagación de 15ns. Como se puede apreciar, las características de este dispositivo satisface holgadamente las necesidades planteadas anteriormente. La distribución de pines del mismo se presenta seguidamente.
 
