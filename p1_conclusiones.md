@@ -6,7 +6,7 @@
 
      La programación del microcontrolador resultó ser intuitiva y las características del mismo fueron suficientes para lograr la conversión analógica-digital y el procesamiento de la señal requerido.
 
-     El programa diseñado para la graficación de las señales provenientes del Demoqe128, así como para la interfaz gráfica con el usuario, cumplió con todos los objetivos propuestos. Las señales vistas en el osciloscopio digital se podían apreciar de manera clara y relativamente fluida.
+      El programa diseñado para la graficación de las señales provenientes del Demoqe128, así como para la interfaz gráfica con el usuario, cumplió con todos los objetivos propuestos. Las señales vistas en el osciloscopio digital se podían apreciar de manera clara y relativamente fluida.
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
