@@ -41,19 +41,21 @@ Esta etapa se implementa mediante el uso de un microcontrolador freescale DemoQE
 * **Adquisión:** para representar las señales analógicas se creen variables de 16 bits del tipo _unsigned short, \_en ellas se guardan los resultados de las lecturas de los ADC, para lo cual se emplean las funciones definidas por el fabricante del MCU \_MeasureChan _\(ordena una conversión y guarda el resultado en un buffer\) y _GetChanValue _\(pasa el resultado del buffer a la variable indicada\). Para las señales binarias se emplea el GPIO del MCU, y los mismos son leídos mediante la función estándar _GetVal_.
 * **Pre-procesamiento:** para poder enviar de manera eficiente y segura los dos canales digitales y analógicos codificados es necesario desarrollar un protocolo de comunicación de enlace. El protocolo empleado fue desarrollado en conjunto, el mismo transmite paquetes de un byte cada uno mediante la siguiente convención:
 
-| 00  -        ChAn0\[11:6\] | 1 -  X  -     ChAn0\[5:0\] |  1 - ChDig0 -  ChAn1\[11:6\] | 1 - ChDig1 -  ChAn1\[5:0\] |
+| 00  -        ChAn0\[11:6\] | 1 -  X  -     ChAn0\[5:0\] | 1 - ChDig0 -  ChAn1\[11:6\] | 1 - ChDig1 -  ChAn1\[5:0\] |
 | :--- | :--- | :--- | :--- |
 
 
-Para construir los paquetes se emplea una variable de 32 bits _unsigned long_, en la cual  mediante una función _make\_packet _contruye la estructura indicada. La data codificada en la variable de 32 bits mencionada corresponde a la información final a transmitir.
+Para construir los paquetes se emplea una variable de 32 bits _unsigned long_, en la cual  mediante una función \_make\_packet \_contruye la estructura indicada. La data codificada en la variable de 32 bits mencionada corresponde a la información final a transmitir.
 
-* **Transmisión: **para transmitir la información codificada, se emplea la función estándar _SendBlock, _la cual permite enviar un bloque de un número definido de bytes. De este modo, dicha función se encarga de enviar los cuatro bytes de la información codificada siguiendo el protocolo UART.
+* **Transmisión: **para transmitir la información codificada, se emplea la función estándar \_SendBlock, \_la cual permite enviar un bloque de un número definido de bytes. De este modo, dicha función se encarga de enviar los cuatro bytes de la información codificada siguiendo el protocolo UART.
 
 #### Recepción e interfaz con el usuario.
 
 La interfaz fue programada en python usando la librería PyQt4. El diseño consta de una barra de navegación en la región superior en la que se pueden realizar diversas funciones como realizar zoom, guardar una captura, etc. En la región central se encuentra el canvas en el cual se grafican los datos provenientes del Demoqe128. En la región inferior se encuentran los checkbox para la selección de canales y el grid, y los menús desplegables para la selección de la escala de tiempo y amplitud.
 
 El diseño de la interfaz de usuario se muestra a continuación:
+
+![](/assets/import1.png)
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
