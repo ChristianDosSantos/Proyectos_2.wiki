@@ -45,9 +45,9 @@ Esta etapa se implementa mediante el uso de un microcontrolador freescale DemoQE
 | :--- | :--- | :--- | :--- |
 
 
-Para construir los paquetes se emplea una variable de 32 bits _unsigned long_, en la cual  mediante una función \_make\_packet \_contruye la estructura indicada. La data codificada en la variable de 32 bits mencionada corresponde a la información final a transmitir.
+Para construir los paquetes se emplea una variable de 32 bits _unsigned long_, en la cual  mediante una función _make\_packet_ contruye la estructura indicada. La data codificada en la variable de 32 bits mencionada corresponde a la información final a transmitir.
 
-* **Transmisión: **para transmitir la información codificada, se emplea la función estándar \_SendBlock, \_la cual permite enviar un bloque de un número definido de bytes. De este modo, dicha función se encarga de enviar los cuatro bytes de la información codificada siguiendo el protocolo UART.
+* **Transmisión:** para transmitir la información codificada, se emplea la función estándar _SendBlock_, la cual permite enviar un bloque de un número definido de bytes. De este modo, dicha función se encarga de enviar los cuatro bytes de la información codificada siguiendo el protocolo UART.
 
 #### Recepción e interfaz con el usuario.
 
