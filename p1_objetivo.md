@@ -2,8 +2,7 @@
 
 **General:**
 
-* Diseñar e implementar un osciloscopio digital con canales analógicos y digitales.\*\*  
-  \*\*
+* Diseñar e implementar un osciloscopio digital con canales analógicos y digitales.
 
 **Específicos:**
 
