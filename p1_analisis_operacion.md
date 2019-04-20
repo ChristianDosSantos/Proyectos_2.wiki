@@ -36,16 +36,16 @@ Finalmente, el circuito final a emplear es el siguiente:
 
 #### Adquisión, pre-procesamiento y transmisión.
 
-Etapa etapa se implementa mediante el uso de un microcontrolador freescale DemoQE128, el cual 
+Esta etapa se implementa mediante el uso de un microcontrolador freescale DemoQE128. Para ello se hace uso de los módulos integrados: convertidor análogico digital de 12 bits para la adquisión y muestreo, y el módulo serial UART para la transmisión de la información obtenida hacia un ordenador. La implementación final se realizó mediante un software embebido que le permite al microcontrolador mencionado realizar tareas necesarias para cumplir con los objetivos planteados. A continuación se presenta una breve descripción del software desarrollado para esta etapa.
+
+* **Adquisión:** para representar las señales analógicas se creen variables de 16 bits del tipo _unsigned short, _en ellas se guardan los resultados de las lecturas de los ADC, para lo cual se emplean las funciones definidas por el fabricante del MCU _MeasureChan _\(ordena una conversión y guarda el resultado en un buffer\) y _GetChanValue _\(pasa el resultado del buffer a la variable indicada\). Para las señales binarias se emplea el GPIO del MCU, y los mismos son leídos mediante la función estándar _GetVal_.
+* **Pre-procesamiento:** 
 
 #### Recepción e interfaz con el usuario.
 
 La interfaz fue programada en python usando la librería PyQt4. El diseño consta de una barra de navegación en la región superior en la que se pueden realizar diversas funciones como realizar zoom, guardar una captura, etc. En la región central se encuentra el canvas en el cual se grafican los datos provenientes del Demoqe128. En la región inferior se encuentran los checkbox para la selección de canales y el grid, y los menús desplegables para la selección de la escala de tiempo y amplitud.
 
 El diseño de la interfaz de usuario se muestra a continuación:
-
-  
-
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
