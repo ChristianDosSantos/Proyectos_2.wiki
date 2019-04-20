@@ -12,8 +12,6 @@ Se desea diseñar e implementar un osciloscopio digital que cumpla con las sigui
 
 * Debe indicar el error cuantificación, muestreo y tolerancia de los sensores.
 
-* Módulos de procesamiento digitales: filtros digitales \(FIR, IIR\).
-
 * Interfaz con el usuario intuitiva y de fácil manejo.
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
