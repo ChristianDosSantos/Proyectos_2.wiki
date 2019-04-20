@@ -55,7 +55,7 @@ La interfaz fue programada en python usando la librería PyQt4. El diseño const
 
 El diseño de la interfaz de usuario se muestra a continuación:
 
-![](/assets/import1.png)
+![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/import1.png)
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
