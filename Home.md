@@ -1,6 +1,17 @@
-# Proyectos
+# Repositorio para la materia EC3882 
 
-* Proyecto I: **Diseño e implementación de un osciloscopio digital.** 
+### Estudiantes:
+
+* Jesús Colmenares, carnet: 14-11384
+* Christian Dos Santos, carnet: 14-10315
+
+### Grupo: 8
+
+### Proyectos:
+
+* Proyecto I: **Diseño e implementación de un osciloscopio digital.**
+
+
 
 1. [Objetivos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_objetivo)
 
@@ -21,6 +32,8 @@
 9. [Análisis de costos](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_analisis_costos)
 
 10. [Referencias](https://github.com/ChristianDosSantos/Proyectos_2/wiki/p1_referencias)
+
+
 
 * Proyecto II: Por definir
 

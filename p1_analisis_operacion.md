@@ -32,11 +32,20 @@ Para la subetapa de protección se plantea emplear un simple limitador de voltaj
 
 Finalmente, el circuito final a emplear es el siguiente:
 
-  ![](https://lh5.googleusercontent.com/ZSMbeBxwTAA7ihpZdDDXiHrvSD8FFXmdcibJI-Re_bNKgc1JeAbvFe19y7cFiweQf7ChyhYJlYUwZT9x2gb_vzCzuWi87R4uhw9T166YPZTNx3mBabDDnaObQsZ4alXBNTpLv4yI)
+![](https://lh5.googleusercontent.com/ZSMbeBxwTAA7ihpZdDDXiHrvSD8FFXmdcibJI-Re_bNKgc1JeAbvFe19y7cFiweQf7ChyhYJlYUwZT9x2gb_vzCzuWi87R4uhw9T166YPZTNx3mBabDDnaObQsZ4alXBNTpLv4yI)
 
-#### Pre-procesamiento y transmisión.
+#### Adquisión, pre-procesamiento y transmisión.
+
+Etapa etapa se implementa mediante el uso de un microcontrolador freescale DemoQE128, el cual 
 
 #### Recepción e interfaz con el usuario.
+
+La interfaz fue programada en python usando la librería PyQt4. El diseño consta de una barra de navegación en la región superior en la que se pueden realizar diversas funciones como realizar zoom, guardar una captura, etc. En la región central se encuentra el canvas en el cual se grafican los datos provenientes del Demoqe128. En la región inferior se encuentran los checkbox para la selección de canales y el grid, y los menús desplegables para la selección de la escala de tiempo y amplitud.
+
+El diseño de la interfaz de usuario se muestra a continuación:
+
+  
+
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
 
