@@ -2,8 +2,6 @@
 
 A continuación se presentan los resultados obtenidos para las pruebas realizadas con el equipo finalizado.
 
-[https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos\_2/assets/](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/)
-
 * **Señal analógica sinusoidal a 10 Hz con escala total de tiempo de 1s.**![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/image_10Hz.png)
 
 * **Señal analógica sinusoidal  a 100 Hz con escala total de tiempo de 1**
@@ -29,8 +27,6 @@ A continuación se presentan los resultados obtenidos para las pruebas realizada
 * **Presentación de varias señales de manera simultánea \(usando varios canales\).**
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/image_varios.png)
-
-
 
 * **Señal de sincronización.**
 
