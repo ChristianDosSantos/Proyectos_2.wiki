@@ -2,11 +2,7 @@
 
 A continuación se presentan los resultados obtenidos para las pruebas realizadas con el equipo finalizado.
 
-
-
-https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos\_2/assets/
-
-
+[https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos\_2/assets/](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/)
 
 * **Señal analógica sinusoidal a 10 Hz con escala total de tiempo de 1s.**![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/image_10Hz.png)
 
@@ -17,12 +13,6 @@ https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos\_2/assets/
 * **Señal analógica sinusoidal a 100 Hz con escala total de tiempo de 100ms**
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/image_100Hz_2.png)
-
-
-
-
-
-
 
 * **Señal analógica sinusoidal a  1000 Hz con escala total de tiempo de 1s**
 
@@ -40,7 +30,11 @@ https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos\_2/assets/
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/image_varios.png)
 
+
+
+* **Señal de sincronización.**
+
+![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/clock.jpeg)
+
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
-
-
 
