@@ -7,7 +7,7 @@ Luego de rotar el acelerómetro aproximadamente 30° en ambas direcciones se obs
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image5.png)  
 Figura. Respuesta del sensor de posición ante rotación en el eje X
 
-![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image31.png)  
+![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image11.png)  
 Figura. Respuesta del sensor de posición ante rotación en el eje Y
 
 Como se puede apreciar en las gráficas el valor mostrado es aproximadamente 30° para ambos casos y tanto el indicador led como el bloque de texto indican que el dispositivo sufrió una caída en la posición respectiva. Por lo tanto, se considera lograda esta prueba.
