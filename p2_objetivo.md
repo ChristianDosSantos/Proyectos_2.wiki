@@ -16,25 +16,4 @@
 
 * Desarrollar una aplicación de escritorio de alto nivel capaz de recibir la información enviada por el         	sistema embebido, procesarla y a partir de la misma mostrar las medidas obtenidas mediante los sensores y su correspondencia con la orientación de la mano y muñeca del usuario. Debe detectar posiciones notables (horizontal y vertical).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
