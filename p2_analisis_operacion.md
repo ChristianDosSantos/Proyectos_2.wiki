@@ -1,8 +1,9 @@
-Análisis de operación del equipo
+## Análisis de operación del equipo
 
-  El equipo consta de una serie de etapas que permiten captar un fenómeno real, digitalizarlo, procesarlo y presentarlo ante el usuario. Las etapas son las siguientes: transducción y acondicionamiento, adquisición y muestreo, procesamiento digital, comunicación serial e interfaz con el usuario. A continuación se describe la funcionalidad, implementación e integración de las etapas mencionadas.
+El equipo consta de una serie de etapas que permiten captar un fenómeno real, digitalizarlo, procesarlo y presentarlo ante el usuario. Las etapas son las siguientes: transducción y acondicionamiento, adquisición y muestreo, procesamiento digital, comunicación serial e interfaz con el usuario. A continuación se describe la funcionalidad, implementación e integración de las etapas mencionadas.
 
-Transducción y acondicionamiento: constituye la única etapa analógica del equipo, su función consiste en transformar el fenómeno a monitorear (orientación del objeto) en una señal eléctrica, y acondicionar la misma para su óptima digitalización. Para ello se emplea un acelerómetro que permite generar un voltaje proporcional a la magnitud de la aceleración gravitatoria, y un circuito análogico basado en amplificadores operacionales para amplificar la señal  y ajustarla al  nivel necesario. A continuación se presenta el transductor empleado.
+#### **Transducción y acondicionamiento:** 
+Constituye la única etapa analógica del equipo, su función consiste en transformar el fenómeno a monitorear (orientación del objeto) en una señal eléctrica, y acondicionar la misma para su óptima digitalización. Para ello se emplea un acelerómetro que permite generar un voltaje proporcional a la magnitud de la aceleración gravitatoria, y un circuito análogico basado en amplificadores operacionales para amplificar la señal  y ajustarla al  nivel necesario. A continuación se presenta el transductor empleado.
 
    El sensor empleado es un MEMs que mide la aceleración mediante la variación de la capacitancia en una barra en voladizo de silicio, cuya distancia entre placas varía según la aceleración del objeto. Mediante un circuito que transforma dicha capacitancia a voltaje, y un filtro que elimina ruido de alta frecuencia, se obtiene una salida relativamente limpia y proporcional al aceleración. El diagrama de bloques del  sistema integrado se presenta a continuación.
 
