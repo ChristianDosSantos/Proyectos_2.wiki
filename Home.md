@@ -26,7 +26,7 @@
 
 
 
-* Proyecto II: Por definir
+* Proyecto II: **Diseño e implementación de un detector de orientación espacial de muñeca**
 
 
 
