@@ -6,8 +6,6 @@
 
 * Texas Instruments, 	“LM134/LM234/LM334 	3-Terminal Adjustable Current Sources” LM234 datasheet, Dec 2013.
 
-* En.wikipedia.org. (2019). Butterworth filter. [online] Available at: https://en.wikipedia.org/wiki/Butterworth_filter  [Accessed 2 May 2019]
-
-* En.wikipedia.org. (2019). IIR. [online] Available at: https://es.wikipedia.org/wiki/IIR [Accessed 2 May 2019]
+* En.wikipedia.org. (2019). IIR. [online] Available at: https://es.wikipedia.org/wiki/FIR [Accessed 2 Jun 2019]
 
 [IR A HOME](https://github.com/ChristianDosSantos/Proyectos_2/wiki)
