@@ -26,7 +26,7 @@ Se observa en la figura que el programa avisa al usuario tanto con el indicador 
 Al presionar los botones para la desactivación del filtro y la activación del Sleep Mode se observó lo siguiente:
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image2.png)  
-Figura. Sensor de Posiciòn sin filtro
+Figura. Sensor de Posición sin filtro
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image7.png)  
 Figura. Sensor de posición con Sleep Mode activado
