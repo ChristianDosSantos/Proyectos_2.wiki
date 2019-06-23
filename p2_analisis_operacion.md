@@ -24,7 +24,7 @@ A través del PCB de evaluación se puede fijar la sensibilidad simplemente medi
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image14.png)
 
-sta figura ilustra la respuesta de la salida para la sensibilidad escogida, en la que se puede observar que la misma varía en un rango de 1.17 a 2.13 V para variaciones de -1g a +1g. Por otro lado, el esquemático del PCB de evaluación es el siguiente:
+Esta figura ilustra la respuesta de la salida para la sensibilidad escogida, en la que se puede observar que la misma varía en un rango de 1.17 a 2.13 V para variaciones de -1g a +1g. Por otro lado, el esquemático del PCB de evaluación es el siguiente:
 
 ![](https://raw.githubusercontent.com/wiki/ChristianDosSantos/Proyectos_2/assets/p2/image18.png)
 
